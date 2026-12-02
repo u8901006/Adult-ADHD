@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Adult ADHD Daily &middot; 成人 ADHD 文獻日報 &middot; 2026年12月2日</title>
+<meta name="description" content="2026年12月2日 成人注意力不足過動症文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+:root{--bg:#f6f1e8;--surface:#fffaf2;--line:#d8c5ab;--text:#2b2118;--muted:#766453;--accent:#8c4f2b;--accent-soft:#ead2bf;--card-bg:color-mix(in srgb,var(--surface) 92%,white)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at top,#fff6ea 0,var(--bg) 55%,#ead8c6 100%);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Helvetica Neue",Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+.container{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:60px 32px 80px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:52px;animation:fadeDown .6s ease both}
+.logo{width:48px;height:48px;border-radius:14px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;box-shadow:0 4px 20px rgba(140,79,43,.25)}
+.header-text h1{font-size:22px;font-weight:700;color:var(--text);letter-spacing:-.3px}
+.header-meta{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;letter-spacing:.3px}
+.badge-date{background:var(--accent-soft);border:1px solid var(--line);color:var(--accent)}
+.badge-count{background:rgba(140,79,43,.06);border:1px solid var(--line);color:var(--muted)}
+.badge-source{background:transparent;color:var(--muted);font-size:11px;padding:0 4px}
+.summary-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:28px 32px;margin-bottom:32px;box-shadow:0 20px 60px rgba(61,36,15,.06);animation:fadeUp .5s ease .1s both}
+.summary-card h2{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--accent);margin-bottom:16px}
+.summary-text{font-size:15px;line-height:1.8;color:var(--text)}
+.section{margin-bottom:36px;animation:fadeUp .5s ease both}
+.section-title{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;color:var(--text);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.section-icon{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;background:var(--accent-soft)}
+.news-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:22px 26px;margin-bottom:12px;box-shadow:0 8px 30px rgba(61,36,15,.04);transition:background .2s,border-color .2s,transform .2s}
+.news-card:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+.news-card.featured{border-left:3px solid var(--accent)}
+.news-card.featured:hover{border-color:var(--accent)}
+.card-header{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.rank-badge{background:var(--accent);color:#fff7f0;font-weight:700;font-size:12px;padding:2px 8px;border-radius:6px}
+.emoji-icon{font-size:18px}
+.card-header-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.emoji-sm{font-size:14px}
+.news-card h3{font-size:15px;font-weight:600;color:var(--text);margin-bottom:8px;line-height:1.5}
+.journal-source{font-size:12px;color:var(--accent);margin-bottom:8px;opacity:.8}
+.news-card p{font-size:13.5px;line-height:1.75;color:var(--muted)}
+.utility-reason{font-size:12px!important;color:var(--accent)!important;opacity:.85;margin-top:4px}
+.card-footer{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{padding:2px 9px;background:var(--accent-soft);border-radius:999px;font-size:11px;color:var(--accent)}
+.news-card a{font-size:12px;color:var(--accent);text-decoration:none;opacity:.7;margin-left:auto}
+.news-card a:hover{opacity:1}
+.utility-high{color:#5a7a3a;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(90,122,58,.1);border-radius:4px}
+.utility-mid{color:#9f7a2e;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(159,122,46,.1);border-radius:4px}
+.utility-low{color:var(--muted);font-size:11px;font-weight:600;padding:2px 8px;background:rgba(118,100,83,.08);border-radius:4px}
+.utility-sm{font-size:10px}
+.pico-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:12px;background:rgba(255,253,249,.8);border-radius:14px;border:1px solid var(--line)}
+.pico-item{display:flex;gap:8px;align-items:baseline}
+.pico-label{font-size:10px;font-weight:700;color:#fff7f0;background:var(--accent);padding:2px 6px;border-radius:4px;flex-shrink:0}
+.pico-text{font-size:12px;color:var(--muted);line-height:1.4}
+.keywords-section{margin-bottom:36px}
+.keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.keyword{padding:5px 14px;background:var(--accent-soft);border:1px solid var(--line);border-radius:20px;font-size:12px;color:var(--accent);cursor:default;transition:background .2s}
+.keyword:hover{background:rgba(140,79,43,.18)}
+.topic-section{margin-bottom:36px}
+.topic-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.topic-name{font-size:13px;color:var(--muted);width:120px;flex-shrink:0;text-align:right}
+.topic-bar-bg{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.topic-bar{height:100%;background:linear-gradient(90deg,var(--accent),#c47a4a);border-radius:4px;transition:width .6s ease}
+.topic-count{font-size:12px;color:var(--accent);width:24px}
+.links-section{margin-top:48px;display:flex;flex-direction:column;gap:12px;animation:fadeUp .5s ease .4s both}
+.link-card{display:flex;align-items:center;gap:14px;padding:18px 24px;background:var(--card-bg);border:1px solid var(--line);border-radius:24px;text-decoration:none;color:var(--text);transition:all .2s;box-shadow:0 8px 30px rgba(61,36,15,.04)}
+.link-card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+.link-icon{font-size:28px;flex-shrink:0}
+.link-name{font-size:15px;font-weight:700;color:var(--text);flex:1}
+.link-desc{font-size:12px;color:var(--muted);margin-top:2px}
+.link-arrow{font-size:18px;color:var(--accent);font-weight:700}
+footer{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;animation:fadeUp .5s ease .5s both}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.container{padding:36px 18px 60px}.summary-card,.news-card{padding:20px 18px}.pico-grid{grid-template-columns:1fr}footer{flex-direction:column;gap:6px;text-align:center}.topic-name{width:80px;font-size:11px}.links-section{gap:10px}.link-card{padding:14px 18px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🧠</div>
+    <div class="header-text">
+      <h1>Adult ADHD Daily &middot; 成人 ADHD 文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月2日（週三）</span>
+        <span class="badge badge-count">📊 11 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">2026-12-02 文獻日趨臨床實用性與個人化治療。本日共有 5 篇直接聚焦成人 ADHD 的研究，主要集中在藥物真實世界監測（Wearable）、非刺激素藥物（viloxazine ER）的伴隨藥物減少、數位健康介入（線上小組程式）以及 EEG 神經影像學標記。其中 Wearable 研究與 viloxazine ER 研究在臨床實踐影響力最高，顯示出對個體化治療監測與藥物管理的重視。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#1</span>
+        <span class="emoji-icon">📊</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>成人 ADHD 刺激劑藥物的穿戴式遠端生理監測</h3>
+      <p class="journal-source">Psychiatry research &middot; Wearable-derived cardiovascular and autonomic changes associated with ADHD stimulant medication: A remote monitoring study of adults with ADHD.</p>
+      <p>成人 ADHD 刺激劑藥物可導致日間心率、呼吸頻率與脈率變異性顯著變化，且變異有明確時間週期，飲酒與吸煙會獨立放大生理變化，支撐穿戴式設備在個體化藥物監測與風險評估中的應用。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人 ADHD 受試者</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">刺激劑藥物</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">離Medication 期與穩定期</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">心率、呼吸頻率、脈率變異性之生理變化</span></div>
+      </div>
+      <p class="utility-reason">💡 穿戴式設備可實時監測藥物生理影響，協助醫師評估藥物相互作用與生活習慣影響，支撐個體化治療決策。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">藥物治療</span><span class="tag">刺激素類藥物</span><span class="tag">穿戴式健康</span><span class="tag">實證醫學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43072172/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#2</span>
+        <span class="emoji-icon">💊</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>viloxazine ER 可減少其他精神藥物需求</h3>
+      <p class="journal-source">Psychiatry research &middot; Reduction in concomitant psychiatric medications in adults with attention deficit hyperactivity disorder (ADHD) receiving viloxazine ER.</p>
+      <p>viloxazine ER 治療成人 ADHD 後，刺激劑使用量、其他精神藥物數量與受控物質使用量均顯著減少，共病憂鬱與焦慮症狀亦改善，顯示其為一種有效的非刺激治療選擇，可簡化藥物方案。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人 ADHD 病患</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">viloxazine ER (非刺激劑)</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">預治前藥物使用情況</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">刺激劑、其他精神藥物與受控物質使用量之減少</span></div>
+      </div>
+      <p class="utility-reason">💡 提供非刺激劑選項，且證實能降低其他精神藥物依賴，適合多重合併用藥之患者。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">非刺激素藥物</span><span class="tag">伴隨症</span><span class="tag">藥物安全</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43044379/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#3</span>
+        <span class="emoji-icon">👁️</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>成人 ADHD 電腦斷層掃描與行為量測之結合</h3>
+      <p class="journal-source">The European journal of neuroscience &middot; Virtual Reality Attention Tasks in Attention Deficit Hyperactivity Disorder: II. Eye Movement Patterns and Multimodal Behavioural Integration.</p>
+      <p>結合任務2的眼球動態與遺漏錯誤率，可顯著提升 ADHD 分類準確率，支撐在生態有效的 VR 環境中使用多模態量測以強化客觀診斷。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">ADHD 受試者（含成人）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">虛擬實境注意力任務</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">單一眼動或行為量測</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">分類效能與診斷精準度</span></div>
+      </div>
+      <p class="utility-reason">💡 研究潛力大，但需進一步驗證於常規臨床診斷流程之實用性與標準化。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">診斷評估</span><span class="tag">神經科學</span><span class="tag">虛擬實境</span><span class="tag">客觀量測</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43119347/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#4</span>
+        <span class="emoji-icon">🤰</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>成人 ADHD 處理的線上小組支援計畫</h3>
+      <p class="journal-source">Journal of evaluation in clinical practice &middot; A Mixed-Method Feasibility Study of an Online Group Program for Pregnant Women With ADHD.</p>
+      <p>成人 ADHD 孕婦線上小組計畫可接受度高，參與者報告實益包括實用應對策略、同儕支援與自我接納，雖症狀改善幅度有限，但作為 psychosocial 輔助介入具實用價值。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人 ADHD 孕婦</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">10週線上小組程式</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">常規產前照護</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">可接受度、滿意度與症狀變化</span></div>
+      </div>
+      <p class="utility-reason">💡 填補孕期 ADHD 輔助治療的空白，但受眾特定（孕婦），常規成人 ADHD 適用性待進一步探討。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">心理治療</span><span class="tag">孕期用藥</span><span class="tag">數位健康</span><span class="tag">社交支援</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43035005/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#5</span>
+        <span class="emoji-icon">🧠</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>成人 ADHD 中樞神經系統功能連結之 EEG 系統性回顧</h3>
+      <p class="journal-source">Neuroscience and biobehavioral reviews &middot; Convergent functional connectivity alterations in ADHD revealed by EEG: A systematic review across methods, states and spatial scales.</p>
+      <p>EEG 研究一致顯示 ADHD 伴隨後葉整合減弱與前葉補償、大規模腦網絡錯配，以及局域連結增強與全局整合減弱，支撐 EEG 成為臨床可轉譯的腦影像工具。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">ADHD 受試者（含成人）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">EEG 功能連結分析</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">不同分析方法與頻帶</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">收斂的腦網絡病徵標記</span></div>
+      </div>
+      <p class="utility-reason">💡 證實 EEG 可重現 fMRI 觀察到的大腦網絡模式，但目前仍屬研究階段，臨床常規使用仍有距離。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">神經影像學</span><span class="tag">EEG</span><span class="tag">系統性回顧</span><span class="tag">腦網絡</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42705510/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🎓</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>成人 ADHD 大學生之高等教育調適與支持需求</h3>
+      <p class="journal-source">Psychiatry research</p>
+      <p>大學生 ASD、ADHD 與 SpLD 皆顯示較差調適，建議結合跨診斷與診斷導向支援，以改善學術、社交與情緒調適與歸屬感。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">高等教育</span><span class="tag">共病症</span><span class="tag">自閉症共病</span><span class="tag">學業表現</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42998509/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">⚗️</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>痴民大學生認知增強劑使用情況與態度調查</h3>
+      <p class="journal-source">Annals of medicine</p>
+      <p>大學生認知增強劑使用率約 14.6%，與同儕使用經驗與許可態度相關，但知識與學業壓力無顯獨立關聯，提醒需區分產品類別以進行精準干預。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">物質使用</span><span class="tag">共病症</span><span class="tag">流行病學</span><span class="tag">認知增強劑</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42954660/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🚬</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>成人 ADHD 香菸減量與共病心理症狀關聯</h3>
+      <p class="journal-source">Journal of psychiatric research</p>
+      <p>低減組抑鬱分數顯著高於高減組，童年期 ADHD 分數與菸酒使用呈正相關，提示在戒菸或減菸治療中需考量 ADHD 症狀與物質使用之互動。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">物質使用</span><span class="tag">共病症</span><span class="tag">戒菸</span><span class="tag">衝動控制</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42815346/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">💊</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>centanafadine 劑量依賴性效果與安全性系統性回顧</h3>
+      <p class="journal-source">PCN reports : psychiatry and clinical neurosciences</p>
+      <p>centanafadine 高劑量在兒童與青少年顯示顯著改善 ADHD 評分，成人 both 200mg 與 400mg 顯著改善症狀，安全性可接受，提供另一選擇性 NDRI 類藥物。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">藥物治療</span><span class="tag">非刺激素藥物</span><span class="tag">系統性回顧</span><span class="tag">新藥</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42877260/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">👨‍👧</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>增強型父母訓練對 neurodevelopmental 臨床樣本之附加效益</h3>
+      <p class="journal-source">European child & adolescent psychiatry</p>
+      <p>增強型父母訓練在家長 ADHD 評分上顯示優於標準訓練，但經檢正多重比較後無顯著差異，顯示家長心理健康介入需進一步研究以確認臨床效益。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">心理治療</span><span class="tag">父母訓練</span><span class="tag">共病症</span><span class="tag">執行功能</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42560513/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">👁️</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>成人 ADHD 眼動模式與多模態行為整合</h3>
+      <p class="journal-source">The European journal of neuroscience</p>
+      <p>雖同主題，本篇為 Part I，重點分析行為效能，與 TOP Picks 中之 Part II (眼動模式) 互補，作為診斷研究之參考。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">診斷評估</span><span class="tag">虛擬實境</span><span class="tag">客觀量測</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43119347/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+      <div class="topic-row">
+        <span class="topic-name">成人ADHD</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+        <span class="topic-count">8</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">藥物治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:63%"></div></div>
+        <span class="topic-count">5</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">診斷評估</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:38%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">神經影像學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">共病症</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:38%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">數位健康</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:25%"></div></div>
+        <span class="topic-count">2</span>
+      </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">成人ADHD</span><span class="keyword">藥物治療</span><span class="keyword">穿戴式監測</span><span class="keyword">viloxazine</span><span class="keyword">EEG 神經影像</span></div></div>
+
+  <div class="links-section">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">🏥</span>
+      <div><span class="link-name">李政洋身心診所</span><span class="link-desc">專業身心科診所，提供成人 ADHD 評估與治療</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">📬</span>
+      <div><span class="link-name">訂閱電子報</span><span class="link-desc">定期收到最新身心健康資訊與研究整理</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">☕</span>
+      <div><span class="link-name">Buy Me a Coffee</span><span class="link-desc">支持本研究日報持續運作</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/Adult-ADHD">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
