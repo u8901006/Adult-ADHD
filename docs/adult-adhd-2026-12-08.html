@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Adult ADHD Daily &middot; 成人 ADHD 文獻日報 &middot; 2026年12月8日</title>
+<meta name="description" content="2026年12月8日 成人注意力不足過動症文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+:root{--bg:#f6f1e8;--surface:#fffaf2;--line:#d8c5ab;--text:#2b2118;--muted:#766453;--accent:#8c4f2b;--accent-soft:#ead2bf;--card-bg:color-mix(in srgb,var(--surface) 92%,white)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at top,#fff6ea 0,var(--bg) 55%,#ead8c6 100%);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Helvetica Neue",Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+.container{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:60px 32px 80px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:52px;animation:fadeDown .6s ease both}
+.logo{width:48px;height:48px;border-radius:14px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;box-shadow:0 4px 20px rgba(140,79,43,.25)}
+.header-text h1{font-size:22px;font-weight:700;color:var(--text);letter-spacing:-.3px}
+.header-meta{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;letter-spacing:.3px}
+.badge-date{background:var(--accent-soft);border:1px solid var(--line);color:var(--accent)}
+.badge-count{background:rgba(140,79,43,.06);border:1px solid var(--line);color:var(--muted)}
+.badge-source{background:transparent;color:var(--muted);font-size:11px;padding:0 4px}
+.summary-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:28px 32px;margin-bottom:32px;box-shadow:0 20px 60px rgba(61,36,15,.06);animation:fadeUp .5s ease .1s both}
+.summary-card h2{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--accent);margin-bottom:16px}
+.summary-text{font-size:15px;line-height:1.8;color:var(--text)}
+.section{margin-bottom:36px;animation:fadeUp .5s ease both}
+.section-title{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;color:var(--text);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.section-icon{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;background:var(--accent-soft)}
+.news-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:22px 26px;margin-bottom:12px;box-shadow:0 8px 30px rgba(61,36,15,.04);transition:background .2s,border-color .2s,transform .2s}
+.news-card:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+.news-card.featured{border-left:3px solid var(--accent)}
+.news-card.featured:hover{border-color:var(--accent)}
+.card-header{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.rank-badge{background:var(--accent);color:#fff7f0;font-weight:700;font-size:12px;padding:2px 8px;border-radius:6px}
+.emoji-icon{font-size:18px}
+.card-header-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.emoji-sm{font-size:14px}
+.news-card h3{font-size:15px;font-weight:600;color:var(--text);margin-bottom:8px;line-height:1.5}
+.journal-source{font-size:12px;color:var(--accent);margin-bottom:8px;opacity:.8}
+.news-card p{font-size:13.5px;line-height:1.75;color:var(--muted)}
+.utility-reason{font-size:12px!important;color:var(--accent)!important;opacity:.85;margin-top:4px}
+.card-footer{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{padding:2px 9px;background:var(--accent-soft);border-radius:999px;font-size:11px;color:var(--accent)}
+.news-card a{font-size:12px;color:var(--accent);text-decoration:none;opacity:.7;margin-left:auto}
+.news-card a:hover{opacity:1}
+.utility-high{color:#5a7a3a;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(90,122,58,.1);border-radius:4px}
+.utility-mid{color:#9f7a2e;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(159,122,46,.1);border-radius:4px}
+.utility-low{color:var(--muted);font-size:11px;font-weight:600;padding:2px 8px;background:rgba(118,100,83,.08);border-radius:4px}
+.utility-sm{font-size:10px}
+.pico-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:12px;background:rgba(255,253,249,.8);border-radius:14px;border:1px solid var(--line)}
+.pico-item{display:flex;gap:8px;align-items:baseline}
+.pico-label{font-size:10px;font-weight:700;color:#fff7f0;background:var(--accent);padding:2px 6px;border-radius:4px;flex-shrink:0}
+.pico-text{font-size:12px;color:var(--muted);line-height:1.4}
+.keywords-section{margin-bottom:36px}
+.keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.keyword{padding:5px 14px;background:var(--accent-soft);border:1px solid var(--line);border-radius:20px;font-size:12px;color:var(--accent);cursor:default;transition:background .2s}
+.keyword:hover{background:rgba(140,79,43,.18)}
+.topic-section{margin-bottom:36px}
+.topic-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.topic-name{font-size:13px;color:var(--muted);width:120px;flex-shrink:0;text-align:right}
+.topic-bar-bg{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.topic-bar{height:100%;background:linear-gradient(90deg,var(--accent),#c47a4a);border-radius:4px;transition:width .6s ease}
+.topic-count{font-size:12px;color:var(--accent);width:24px}
+.links-section{margin-top:48px;display:flex;flex-direction:column;gap:12px;animation:fadeUp .5s ease .4s both}
+.link-card{display:flex;align-items:center;gap:14px;padding:18px 24px;background:var(--card-bg);border:1px solid var(--line);border-radius:24px;text-decoration:none;color:var(--text);transition:all .2s;box-shadow:0 8px 30px rgba(61,36,15,.04)}
+.link-card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+.link-icon{font-size:28px;flex-shrink:0}
+.link-name{font-size:15px;font-weight:700;color:var(--text);flex:1}
+.link-desc{font-size:12px;color:var(--muted);margin-top:2px}
+.link-arrow{font-size:18px;color:var(--accent);font-weight:700}
+footer{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;animation:fadeUp .5s ease .5s both}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.container{padding:36px 18px 60px}.summary-card,.news-card{padding:20px 18px}.pico-grid{grid-template-columns:1fr}footer{flex-direction:column;gap:6px;text-align:center}.topic-name{width:80px;font-size:11px}.links-section{gap:10px}.link-card{padding:14px 18px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🧠</div>
+    <div class="header-text">
+      <h1>Adult ADHD Daily &middot; 成人 ADHD 文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月8日（週二）</span>
+        <span class="badge badge-count">📊 15 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻以成人ADHD之神經機制、診斷框架與長期治療結論為核心。新現論文探討視覺支配異常、VR診斷模型及ATP9A基因與精神病的關聯，同時有大規模 cohort study 提供關於 stimulant 使用長期成效的實務指引。此外，仍有大量探討共病、基因風險及跨代影響的研究，反映臨床需求從單一症狀管理轉向整合性評估與預防。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#1</span>
+        <span class="emoji-icon">📊</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>成人ADHD stimulant use 長期結論：荷蘭 NeuroIMAGE cohort 研究</h3>
+      <p class="journal-source">European neuropsychopharmacology &middot; Long-term outcomes of childhood ADHD stimulant use trajectories.</p>
+      <p>在 143 位成人 ADHD 受試者的長期追蹤中，童年期 stimulant 使用軌跡（early-and-intense、late-and-moderate、stimulant-naïve）在 51 個成人結項（精神、行為、學業、職場等）上無顯著差異，唯 callous and unemotional traits 有顯著差異，提示童年 stimulant 使用可能無持久效，或其影響被先前因素所掩蓋。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">童年期 ADHD 受試者 (N=324)，隨訊至成年 (Mage=28.34) </span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">童年期 stimulant 藥物使用軌跡分類</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">三組 stimulant 使用軌跡比較 (early-and-intense vs late-and-moderate vs stimulant-naïve)</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">7大域成人結項比較；僅行為情緒域之 callous and unemotional traits 有顯著差異</span></div>
+      </div>
+      <p class="utility-reason">💡 提供實證資料告知臨床：童年 stimulant 使用不預測大多成人功能結項，有助於與患者討論治療預期與風險。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">藥物治療</span><span class="tag"> stimulant</span><span class="tag">縱盡性研究</span><span class="tag">長期結論</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42664720/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#2</span>
+        <span class="emoji-icon">🧠</span>
+        <span class="utility-low">低實用性</span>
+      </div>
+      <h3>成人 ADHD 視覺支配異常：Colavita 範式研究</h3>
+      <p class="journal-source">European archives of psychiatry and clinical neuroscience &middot; Diminished visual dominance in adults with attention deficit-hyperactivity disorder in the Colavita paradigm.</p>
+      <p>成人 ADHD 組在視聽競爭任務中視覺優勢顯著降低 (43.4%) 相於對照組 (68.8%)，提示 ADHD 者具有聽覺加權的感官選擇配置與跨模態衝突下之頂腦調節效率不足，可能解釋感官處理異常與注意力缺陷。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人 ADHD (n=26) 與健康對照 (n=18)</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">Colavita 視覺優勢範式任務</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">ADHD 組 vs 對照組</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">視覺主導比率顯著降低；反應時間變異數增加；證實 ADHD 者感官整合模式異常</span></div>
+      </div>
+      <p class="utility-reason">💡 屬實驗室基礎研究，暫無直接治療指引意義，但有助理解 ADHD 感官加工異常。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">神經科學</span><span class="tag">感官處理</span><span class="tag">視覺支配</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42870001/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#3</span>
+        <span class="emoji-icon">👁️</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>成人 ADHD VR 診斷模型：虛擬郵件分類任務</h3>
+      <p class="journal-source">European archives of psychiatry and clinical neuroscience &middot; Virtual reality (bio-)markers differentiate ADHD from depression and controls.</p>
+      <p>利用虛擬實境郵件分類任務(VIST)之多模態數據建置分類模型，單一特徵（自覺注意力不足）即可將 ADHD 與對照區分準確率 0.85；結合主客觀量測則可區分 ADHD 与抑鬱症 (balanced accuracy 0.75)，顯示 VR 在 ADHD 鑑別診斷與藥物效應偵測上具潛力。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">未服藥 ADHD (n=43)、服藥 ADHD (n=23)、MDD (n=16) 與對照 (n=21)</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">虛擬郵件分類任務 (VEST) 多模態量測</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">ADHD vs MDD vs Controls; Medicated vs Unmedicated ADHD</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">最高平衡準確率 0.85 (單一自變項)；ADHD 與 MDD 區分 0.75；服用藥物影響客觀量測</span></div>
+      </div>
+      <p class="utility-reason">💡 作為輔助診斷工具具潛力，特別是區分 ADHD 與併發抑鬱時；目前仍屬研究階段，不可替代臨床評估。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">神經影像學</span><span class="tag">VR</span><span class="tag">診斷工具</span><span class="tag">轉譯醫學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42869999/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#4</span>
+        <span class="emoji-icon">💬</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>ADHD 診斷非確認的溝通框架：ASSERT</h3>
+      <p class="journal-source">PEC innovation &middot; A consensus-derived communication framework for delivering diagnostic non-confirmation in adult neurodevelopmental assessment.</p>
+      <p>依據共識開發之 ASSERT 框架，專為傳達成人 ADHD/自閉症診斷非確認結果而設計。核心要素包括易懂語言、醫師對診斷準則的熟悉度以及完整的診斷依據說明，有助改善患者在得知診斷結果時的情緒體驗與對話品質。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">尋求成人 ADHD/自閉症評估的個體</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">ASSERT 溝通框架</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傳統診斷傳達方式</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">框架六大域 (Anticipate, Set up, Seek understanding, Empathise, Reframe, Team plan) 經專家 Ranking，於傳達非確認診斷時具統計顯著性 (雖協議弱)</span></div>
+      </div>
+      <p class="utility-reason">💡 臨床上「傳達診斷結果」是極具挑戰性的時刻，本框架提供結構化指引，可提升患者接受度與減少潛在的心理創傷，為即時臨床實踐提供高實用價值。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">診斷評估</span><span class="tag">溝通框架</span><span class="tag">心理支援</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43107142/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#5</span>
+        <span class="emoji-icon">👨‍👩‍👧</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>親代 ADHD 與子代不良結論：全國掏冊研究</h3>
+      <p class="journal-source">Molecular psychiatry &middot; Association between parental ADHD and adverse offspring outcomes: Evidence from a nationwide Swedish register-based study.</p>
+      <p>在 116 萬出生兒竒的nationwide cohort 中，父母有 ADHD 顯著增加子代患精神、行為與體質疾病的風險（HR 1.49-4.47）。調整子代本身 ADHD 後關聯減弱但仍顯著，提示 ADHD 有廣泛的跨代影響，早期家庭識別與預防策略對子代健康至關重要。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">出生於 2000-2014 年的 Swedish 國籍兒竒 (N=1,164,580)</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">父母 ADHD 狀態 (診斷或藥物處方)</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無父母 ADHD 者 vs 有父母 ADHD 者</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">24項 offspring outcomes (psychiatric, behavioral, somatic) 皆有上調風險；調整子代 ADHD 後部分關聯消失</span></div>
+      </div>
+      <p class="utility-reason">💡 大規模註冊研究證實 ADHD 具有跨代遺傳與環境風險，提醒臨床醫生在治療患者時應順帶詢問家族史，並提供家庭導向的預防議題。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">流行病學</span><span class="tag">跨代影響</span><span class="tag">基因風險</span><span class="tag">共病症</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42509311/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#6</span>
+        <span class="emoji-icon">👴</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>成人 ADHD 神經影像系統綜述：老年 ADHD 脳變遷</h3>
+      <p class="journal-source">Dialogues in clinical neuroscience &middot; A systematic review of neuroimaging studies of adults aged 35 and older with clinical, symptomatic and genetic risk for attention-deficit/hyperactivity disorder.</p>
+      <p>系統性回顧 13 篇老年 ADHD 受試者之腦部影像研究。中年組顯示廣泛的皮質結構差異，老年組則主要表現額葉異常，提示 ADHD 神經生物學特徵可能隨年齡增長而演變或被重新補償。遺傳風險與 Alzheimer pathology 間亦有交互作用，凸顯老年 ADHD 需關注認知衰退風險。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">35 歲以上之臨床、症狀或遺傳風險 ADHD 成人</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">神經影像學量測 (MRI/fMRI)</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">ADHD 群 vs 對照群</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">顯示脳結構隨年齡演變：中年廣泛變異，老年集中於額葉；遺傳風險與 AD pathology 交互作用</span></div>
+      </div>
+      <p class="utility-reason">💡 對於老年 ADHD 患者的認知衰退風險評估與隨訊有指引意義，有助於多學科團隊協作規劃長照需求。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">神經影像學</span><span class="tag">老年ADHD</span><span class="tag">認知衰退</span><span class="tag">系統性回顧</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42472451/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#7</span>
+        <span class="emoji-icon">👁️‍🗨️</span>
+        <span class="utility-low">低實用性</span>
+      </div>
+      <h3>成人 ADHD 與角膜突化之關聯：大型隊列研究</h3>
+      <p class="journal-source">Canadian journal of ophthalmology &middot; Association between attention deficit hyperactivity disorder and keratoconus.</p>
+      <p>大型成人隊列研究證實 ADHD 者患角膜突化之機率為對照組 2.36 倍，即便調整共病、藥物與眼部症狀後關聯仍顯著 (OR 2.43)。提示 ADHD 者可能有較高眼科檢查需求，尤其是關於 tear-film 相關問題（可能為揉眼代偵）。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人 ADHD (n=10,090) 與對照 (n=30,270)， mean age 42.3 years</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">ADHD 診斷 vs 無 ADHD</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">傾向比分數比對後之 ADHD vs 對照</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">ADHD 組 KC prevalence 0.33% vs 對照 0.14%；調整後 OR 2.43 (95% CI 1.28-4.61)</span></div>
+      </div>
+      <p class="utility-reason">💡 屬特定器官(眼科)共病關聯，臨床上尚無標準篩檢建議，但提醒醫療跨領域關注。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">共病症</span><span class="tag">眼科</span><span class="tag">物理健康</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42457150/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🧘</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>成人 ADHD 溝通策略：Mindfulness as session-introduction in CBT</h3>
+      <p class="journal-source">Journal of clinical psychology</p>
+      <p>個別兒童青少年 CBT 中之 session-introducing mindfulness (IG-M) 相比無標準介入 (CG) 在症狀減少與治療聯盟提升上顯著優於對照，雖與放松介入 (CG-R) 相比無顯著差異，提示 mindfulness 可作為 CBT 之有效啟動介入。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">CBT</span><span class="tag">mindfulness</span><span class="tag">治療聯盟</span><span class="tag">症狀管理</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42667691/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🎨</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>ADHD 與創造力之關聯：童年期研究</h3>
+      <p class="journal-source">Journal of experimental child psychology</p>
+      <p>童年期 ADHD 特質與寫作創造力呈小負相關，創造力未能調節 ADHD 與後期幸福感間之負面關聯。提示需多元化創造力量測以探究 ADHD 正向特質發展路徑。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">創造力</span><span class="tag">兒童ADHD</span><span class="tag">幸福感</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42790392/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🔪</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>父母 ADHD 影響子代：生物 markers 研究</h3>
+      <p class="journal-source">Journal of psychiatric research</p>
+      <p>監禁人口中 lifetime suicide attempt 率 24.2%，與終身情緒障礙、PTSD、邊緣型人格障礙以及自覺之自我概念問題顯著相關。生物標記物（5-HT/鯉胺路徑）無顯著關聯，提示心理社會因素為 suicide 風險之主要駕馭者。</p>
+      <div class="card-footer">
+        <span class="tag">心理健康</span><span class="tag">自殺風險</span><span class="tag">共病症</span><span class="tag">監禁人口</span>
+        <a href="pubmed.ncbi.nlm.nih.gov/43103176/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">💻</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>數位 CBT 於慢性疼痛與 ADHD 特質之試驗</h3>
+      <p class="journal-source">Internet interventions</p>
+      <p>對照研究顯示，無論是治療師引導還是自行導向之數位 CBT，皆顯著減少慢性疼痛患者之疼痛憤慨與憂鬱症狀，兩組間無顯著差異，證實此類數位介入在 ADHD/ASD 特質成人中具可行性與接受度。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">數位健康</span><span class="tag">CBT</span><span class="tag">慢性疼痛</span><span class="tag">併發症</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43022349/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">👁️</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>成人 ADHD 進階診斷模型：VR 區分 ADHD 與抑鬱</h3>
+      <p class="journal-source">European archives of psychiatry and clinical neuroscience</p>
+      <p>同上 Rank 3 之高階論文，未列入 top_picks 但作為深入研究選項。利用虛擬實境任務之多模態數據，達成 ADHD 與 MDD 之區分 (balanced accuracy 0.75)；證實自我報告 inattentiveness 單一特徵即具高鑑別力。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">VR</span><span class="tag">診斷模型</span><span class="tag">轉譯研究</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42869999/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">📚</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>成人 ADHD 系統性繹力：老年神經影像綜述</h3>
+      <p class="journal-source">Dialogues in clinical neuroscience</p>
+      <p>同上 Rank 6 之深度解讀，探討老年組 ADHD 之腦結構變化與 Alzheimer pathology 之交互作用，提供長期照護與認知衰退風險評估之科學依據。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">神經影像學</span><span class="tag">老年ADHD</span><span class="tag">系統性回顧</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42472451/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">👨‍👩‍👧</span>
+        <span class="utility-high utility-sm">高</span>
+      </div>
+      <h3>ADHD 診斷框架親代影響：全國掏冊研究</h3>
+      <p class="journal-source">Molecular psychiatry</p>
+      <p>同上 Rank 5 之關鍵發現，大規模註冊研究證實父母 ADHD 顯著增加子代 psychiatric、behavioral 與 somatic disorders 風險，強調跨代預防與早期識別的重要性。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">流行病學</span><span class="tag">跨代影響</span><span class="tag">基因風險</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42509311/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🧠</span>
+        <span class="utility-low utility-sm">低</span>
+      </div>
+      <h3>成人 ADHD 視覺支配與感官加工</h3>
+      <p class="journal-source">European archives of psychiatry and clinical neuroscience</p>
+      <p>同上 Rank 2 之實驗室發現，成人 ADHD 確實表現出視覺主導減弱及聽覺加權感官選擇配置，為理解 ADHD 感官加工異常提供實驗室實據。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">神經科學</span><span class="tag">感官處理</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42870001/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+      <div class="topic-row">
+        <span class="topic-name">成人ADHD</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+        <span class="topic-count">7</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">藥物治療</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:43%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">診斷評估</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:43%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">神經影像學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:43%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">共病症</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">CBT</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">流行病學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:29%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">老年ADHD</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">數位健康</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">1</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">創造力</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:14%"></div></div>
+        <span class="topic-count">1</span>
+      </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">成人ADHD</span><span class="keyword">臨床研究</span><span class="keyword">症狀管理</span><span class="keyword">跨代影響</span><span class="keyword">神經影像</span><span class="keyword">診斷工具</span><span class="keyword">藥物治療</span><span class="keyword">數位健康</span><span class="keyword">CBT</span><span class="keyword">共病症</span></div></div>
+
+  <div class="links-section">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">🏥</span>
+      <div><span class="link-name">李政洋身心診所</span><span class="link-desc">專業身心科診所，提供成人 ADHD 評估與治療</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">📬</span>
+      <div><span class="link-name">訂閱電子報</span><span class="link-desc">定期收到最新身心健康資訊與研究整理</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">☕</span>
+      <div><span class="link-name">Buy Me a Coffee</span><span class="link-desc">支持本研究日報持續運作</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/Adult-ADHD">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
