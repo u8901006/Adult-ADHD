@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Adult ADHD Daily &middot; 成人 ADHD 文獻日報 &middot; 2026年12月23日</title>
+<meta name="description" content="2026年12月23日 成人注意力不足過動症文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<style>
+:root{--bg:#f6f1e8;--surface:#fffaf2;--line:#d8c5ab;--text:#2b2118;--muted:#766453;--accent:#8c4f2b;--accent-soft:#ead2bf;--card-bg:color-mix(in srgb,var(--surface) 92%,white)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(circle at top,#fff6ea 0,var(--bg) 55%,#ead8c6 100%);color:var(--text);font-family:"Noto Sans TC","PingFang TC","Helvetica Neue",Arial,sans-serif;min-height:100vh;overflow-x:hidden}
+.container{position:relative;z-index:1;max-width:880px;margin:0 auto;padding:60px 32px 80px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:52px;animation:fadeDown .6s ease both}
+.logo{width:48px;height:48px;border-radius:14px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;box-shadow:0 4px 20px rgba(140,79,43,.25)}
+.header-text h1{font-size:22px;font-weight:700;color:var(--text);letter-spacing:-.3px}
+.header-meta{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap;align-items:center}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:11px;letter-spacing:.3px}
+.badge-date{background:var(--accent-soft);border:1px solid var(--line);color:var(--accent)}
+.badge-count{background:rgba(140,79,43,.06);border:1px solid var(--line);color:var(--muted)}
+.badge-source{background:transparent;color:var(--muted);font-size:11px;padding:0 4px}
+.summary-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:28px 32px;margin-bottom:32px;box-shadow:0 20px 60px rgba(61,36,15,.06);animation:fadeUp .5s ease .1s both}
+.summary-card h2{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1.6px;color:var(--accent);margin-bottom:16px}
+.summary-text{font-size:15px;line-height:1.8;color:var(--text)}
+.section{margin-bottom:36px;animation:fadeUp .5s ease both}
+.section-title{display:flex;align-items:center;gap:10px;font-size:17px;font-weight:700;color:var(--text);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.section-icon{width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0;background:var(--accent-soft)}
+.news-card{background:var(--card-bg);border:1px solid var(--line);border-radius:24px;padding:22px 26px;margin-bottom:12px;box-shadow:0 8px 30px rgba(61,36,15,.04);transition:background .2s,border-color .2s,transform .2s}
+.news-card:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+.news-card.featured{border-left:3px solid var(--accent)}
+.news-card.featured:hover{border-color:var(--accent)}
+.card-header{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.rank-badge{background:var(--accent);color:#fff7f0;font-weight:700;font-size:12px;padding:2px 8px;border-radius:6px}
+.emoji-icon{font-size:18px}
+.card-header-row{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.emoji-sm{font-size:14px}
+.news-card h3{font-size:15px;font-weight:600;color:var(--text);margin-bottom:8px;line-height:1.5}
+.journal-source{font-size:12px;color:var(--accent);margin-bottom:8px;opacity:.8}
+.news-card p{font-size:13.5px;line-height:1.75;color:var(--muted)}
+.utility-reason{font-size:12px!important;color:var(--accent)!important;opacity:.85;margin-top:4px}
+.card-footer{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.tag{padding:2px 9px;background:var(--accent-soft);border-radius:999px;font-size:11px;color:var(--accent)}
+.news-card a{font-size:12px;color:var(--accent);text-decoration:none;opacity:.7;margin-left:auto}
+.news-card a:hover{opacity:1}
+.utility-high{color:#5a7a3a;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(90,122,58,.1);border-radius:4px}
+.utility-mid{color:#9f7a2e;font-size:11px;font-weight:600;padding:2px 8px;background:rgba(159,122,46,.1);border-radius:4px}
+.utility-low{color:var(--muted);font-size:11px;font-weight:600;padding:2px 8px;background:rgba(118,100,83,.08);border-radius:4px}
+.utility-sm{font-size:10px}
+.pico-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px;padding:12px;background:rgba(255,253,249,.8);border-radius:14px;border:1px solid var(--line)}
+.pico-item{display:flex;gap:8px;align-items:baseline}
+.pico-label{font-size:10px;font-weight:700;color:#fff7f0;background:var(--accent);padding:2px 6px;border-radius:4px;flex-shrink:0}
+.pico-text{font-size:12px;color:var(--muted);line-height:1.4}
+.keywords-section{margin-bottom:36px}
+.keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.keyword{padding:5px 14px;background:var(--accent-soft);border:1px solid var(--line);border-radius:20px;font-size:12px;color:var(--accent);cursor:default;transition:background .2s}
+.keyword:hover{background:rgba(140,79,43,.18)}
+.topic-section{margin-bottom:36px}
+.topic-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.topic-name{font-size:13px;color:var(--muted);width:120px;flex-shrink:0;text-align:right}
+.topic-bar-bg{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.topic-bar{height:100%;background:linear-gradient(90deg,var(--accent),#c47a4a);border-radius:4px;transition:width .6s ease}
+.topic-count{font-size:12px;color:var(--accent);width:24px}
+.links-section{margin-top:48px;display:flex;flex-direction:column;gap:12px;animation:fadeUp .5s ease .4s both}
+.link-card{display:flex;align-items:center;gap:14px;padding:18px 24px;background:var(--card-bg);border:1px solid var(--line);border-radius:24px;text-decoration:none;color:var(--text);transition:all .2s;box-shadow:0 8px 30px rgba(61,36,15,.04)}
+.link-card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 12px 40px rgba(61,36,15,.08)}
+.link-icon{font-size:28px;flex-shrink:0}
+.link-name{font-size:15px;font-weight:700;color:var(--text);flex:1}
+.link-desc{font-size:12px;color:var(--muted);margin-top:2px}
+.link-arrow{font-size:18px;color:var(--accent);font-weight:700}
+footer{margin-top:32px;padding-top:22px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted);display:flex;justify-content:space-between;animation:fadeUp .5s ease .5s both}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--accent)}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.container{padding:36px 18px 60px}.summary-card,.news-card{padding:20px 18px}.pico-grid{grid-template-columns:1fr}footer{flex-direction:column;gap:6px;text-align:center}.topic-name{width:80px;font-size:11px}.links-section{gap:10px}.link-card{padding:14px 18px}}
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🧠</div>
+    <div class="header-text">
+      <h1>Adult ADHD Daily &middot; 成人 ADHD 文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月23日（週三）</span>
+        <span class="badge badge-count">📊 7 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">本日文獻聚焦於成人 ADHD 的流行病學特徵、診斷工具開發以及共病機制。主要亮點包括：1) 利用潛在畫像分析探討精神分裂症早期患者 ADHD/自閉症特質共現情形；2) 探討成人 ADHD 可能與幼童溶鏈球菌感染及自身免疫標記之關聯；3) 分析監禁成年人自殺風險與 ADHD 等人格特質之關聯；4) 探討極低出生体重兒轉成 adulthood 之轉譯挑戰；5) 評估 ADHD 特質與創意與幸福感之間的複雜關聯。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#1</span>
+        <span class="emoji-icon">🔍</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>潛在畫像分析揭示精神分裂症早期患者 ADHD/自閉症特質之分群</h3>
+      <p class="journal-source">Psychiatry research &middot; Latent profile analysis of psychosis symptoms and ADHD and autistic traits in first-episode psychosis.</p>
+      <p>利用潛在畫像分析識別首次發作精神病患者中 ADHD 與自閉症特質共存的四個臨床分群，顯示執行功能缺陷分群在認知和功能上獨特，為個案分類與個人化支援提供新框架。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">年齡 15-25 歲首次發作精神病患者</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究，採用潛在畫像分析）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無（分群分析）</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">識別四個具臨床意義的特質共現分群，並與認知、功能及人口學變項比較</span></div>
+      </div>
+      <p class="utility-reason">💡 直接影響精神病臨床評估與分群，幫助區分 ADHD/自閉症特質，指引針對性介入與支援規劃。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">自閉症共病</span><span class="tag">診斷評估</span><span class="tag">潛在畫像分析</span><span class="tag">精神分裂症</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43223011/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#2</span>
+        <span class="emoji-icon">🧬</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>成人持續 ADHD 與幼童溶鏈球菌感染、自身免疫標記之關聯研究</h3>
+      <p class="journal-source">Progress in neuro-psychopharmacology & biological psychiatry &middot; Antistreptococcal and anti-basal ganglia antibody profiles, Toll-like receptor polymorphisms, and childhood GAS-like infections in persistent adult ADHD.</p>
+      <p>發現持續成人 ADHD 與童年經常性溶鏈球菌感染、抗-DNase B 及抗基底神經節抗體陽性率升高有關，提示免疫病理機制可能在部分 ADHD 病例中發揮角色。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">成人 ADHD 患者與對照組</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">非 ADHD 対照組</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">童年感染歷史、抗體標記與 ADHD 診斷之關聯；TLR9 多型子群討論</span></div>
+      </div>
+      <p class="utility-reason">💡 提供了成人 ADHD 潛在病因的免疫學證據，雖需儆慎解讀，但可作為未來機制研究與柵檢的切入點。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">流行病學</span><span class="tag">藥物安全</span><span class="tag">神經科學</span><span class="tag">免疫機制</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43103686/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#3</span>
+        <span class="emoji-icon">⚠️</span>
+        <span class="utility-high">高實用性</span>
+      </div>
+      <h3>監禁成年人終身自殺行為與精神病理特質之關聯分析</h3>
+      <p class="journal-source">Journal of psychiatric research &middot; Mental health and biological factors associated with lifetime suicidal behaviour among men in prison: a cross-sectional secondary analysis.</p>
+      <p>在監禁男性中，終身自殺嘗試與情境型人格障礙、創傷後應激症、情緒調節困難及自體認問題顯示出強烈關聯，提醒臨床工作者在評估 ADHD/人格障礙時應同步監測自殺風險。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">加拿大聯邦監獄男性受試者</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">無（比較自殺嘗試與否）</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">確認情境型人格障礙、PTSD、情緒調節問題為自殺風險的穩定預測因子</span></div>
+      </div>
+      <p class="utility-reason">💡 直接關聯 ADHD 常見的情緒調節與衝動控制問題與監禁群體的自殺風險，對危機干預與監獄心理衛生政策具有實務意義。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">情緒調節</span><span class="tag">自殺風險</span><span class="tag">共病症</span><span class="tag">監獄精神衛生</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43103176/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#4</span>
+        <span class="emoji-icon">👶</span>
+        <span class="utility-mid">中實用性</span>
+      </div>
+      <h3>極低出生体重兒轉成 adulthood 之轉譯挑戰與功能預後</h3>
+      <p class="journal-source">Archives of disease in childhood. Fetal and neonatal edition &middot; Transition to adulthood among young adults born with extremely low birth weight: a Swedish national cohort study.</p>
+      <p>極低出生体重兒在 adulthood 較對照組面臨獨立居住、就業/受教育機會較少及情感關係較少的挑戰，特別是有神經發展障礙或極早產者，提示早期介入對改善成人功能預後至關重要。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">極低出生体重兒 (ELBW) 成年人與對照組</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（歷時 cohort 研究）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">足月出生對照組</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">獨立居住、就業/受教育、浪漫關係等 adulthood 軌跡之差異比較</span></div>
+      </div>
+      <p class="utility-reason">💡 提醒對早產兒/ELBW 追診時需關注 ADHD 症狀與功能結果，指導跨領域轉譯與長期追蹤。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">早產</span><span class="tag">轉譯醫學</span><span class="tag">功能預後</span><span class="tag">生命週期</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43039688/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div>
+    <div class="news-card featured">
+      <div class="card-header">
+        <span class="rank-badge">#5</span>
+        <span class="emoji-icon">💡</span>
+        <span class="utility-low">低實用性</span>
+      </div>
+      <h3>ADHD 特質與創意與幸福感之複雜關聯探討</h3>
+      <p class="journal-source">Journal of experimental child psychology &middot; The relationship between product-based creativity and ADHD traits in children and the associations with later well-being.</p>
+      <p>發現 ADHD 特質（特別是注意力不足）與寫作創意負相關，創意並未緩和 ADHD 與後續幸福感負面關聯，提示不應過度浪費「ADHD 創意」迷思，應聚焦於實質症狀管理。</p>
+      
+      <div class="pico-grid">
+        <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">8 歲兒童（包含 ADHD 特質變異者）</span></div>
+        <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無（觀察性研究）</span></div>
+        <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">低創意 vs. 高創意群組</span></div>
+        <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">注意力不足與創意之負相關；創意不調適 ADHD 幸福感負面影響</span></div>
+      </div>
+      <p class="utility-reason">💡 主要釐清 ADHD 正面誤區，提醒臨床工作者與家屬勿因 ADHD 而過度看漂亮或創意，應優先進行證據為基礎的治療。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">創意</span><span class="tag">幸福感</span><span class="tag">流行病學</span><span class="tag">正向症狀</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42790392/" target="_blank" rel="noopener">閱讀原文 →</a>
+      </div>
+    </div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">🔗</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3>邊界型人格特質及相關臨床特徵在情緒障礙患者與對照組中的表現</h3>
+      <p class="journal-source">Acta neuropsychiatrica</p>
+      <p>BPD 特質在情緒障礙患者中顯著高於對照組，尤其是雙極症組，人際敏感度、低彈性、童年/成年 ADHD 特質及易躁易撓情緒為跨診斷的一致預測因子，提示 BPD 與 ADHD 特質可能共享共病路徑。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">邊界型人格障礍</span><span class="tag">共病症</span><span class="tag">情緒障礙</span><span class="tag">流行病學</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/43226039/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <div class="card-header-row">
+        <span class="emoji-sm">⚕️</span>
+        <span class="utility-mid utility-sm">中</span>
+      </div>
+      <h3> hypermobile Ehlers-Danlos 症與 HSD 患者精神藥物使用與心臟電生理特性之回顧分析</h3>
+      <p class="journal-source">Journal of osteopathic medicine</p>
+      <p>hEDS 患者精神藥物使用頻率顯著高於 HSD，其中 ADHD 診斷在 hEDS 中較常見。QTc 間隔差異在正常範圍內，但提醒在共病 ADHD 與結締組織疾患時，需審慎評估精神藥物對心臟電生理之影響。</p>
+      <div class="card-footer">
+        <span class="tag">成人ADHD</span><span class="tag">共病症</span><span class="tag">藥物安全</span><span class="tag">心臟電生理</span><span class="tag">結締組織疾病</span>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42242906/" target="_blank" rel="noopener">PubMed →</a>
+      </div>
+    </div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div>
+      <div class="topic-row">
+        <span class="topic-name">成人ADHD</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+        <span class="topic-count">5</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">流行病學</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">共病症</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:60%"></div></div>
+        <span class="topic-count">3</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">診斷評估</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+        <span class="topic-count">2</span>
+      </div>
+      <div class="topic-row">
+        <span class="topic-name">藥物安全</span>
+        <div class="topic-bar-bg"><div class="topic-bar" style="width:40%"></div></div>
+        <span class="topic-count">2</span>
+      </div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">成人ADHD</span><span class="keyword">診斷評估</span><span class="keyword">流行病學</span><span class="keyword">共病症</span><span class="keyword">潛在畫像分析</span><span class="keyword">免疫機制</span><span class="keyword">自殺風險</span><span class="keyword">轉譯醫學</span><span class="keyword">創意</span><span class="keyword">心臟安全</span></div></div>
+
+  <div class="links-section">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">🏥</span>
+      <div><span class="link-name">李政洋身心診所</span><span class="link-desc">專業身心科診所，提供成人 ADHD 評估與治療</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">📬</span>
+      <div><span class="link-name">訂閱電子報</span><span class="link-desc">定期收到最新身心健康資訊與研究整理</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">☕</span>
+      <div><span class="link-name">Buy Me a Coffee</span><span class="link-desc">支持本研究日報持續運作</span></div>
+      <span class="link-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3.5-lightning-30b-a3b</span>
+    <span><a href="https://github.com/u8901006/Adult-ADHD">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
